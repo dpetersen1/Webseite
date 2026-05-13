@@ -1,0 +1,75 @@
+---
+title: "About"
+# TODO: Seitentitel anpassen, z.B. "CV" oder "Über mich"
+---
+
+<!-- TODO: Diese Seite dient als Lebenslauf (CV). Passe alle Abschnitte
+     mit deinen eigenen Informationen an. Nicht benötigte Abschnitte
+     können gelöscht oder auskommentiert werden. -->
+
+## Aktuelle Position
+
+<!-- TODO: Aktuelle Stelle(n) eintragen. Format: Titel, Institution, Zeitraum -->
+
+- **[Berufsbezeichnung, z.B. Wissenschaftliche/r Mitarbeiter/in]**,
+  [Institut/Lehrstuhl], [Universität], seit [Jahr]
+
+## Ausbildung
+
+<!-- TODO: Akademischen Werdegang eintragen, neueste Einträge zuerst -->
+
+- **Promotion** (laufend), [Fachbereich], [Universität], seit [Jahr]
+  - Arbeitstitel: *[Arbeitstitel der Dissertation]*
+  - Betreuung: [Name der Betreuungsperson]
+
+- **[Abschluss, z.B. M.A. / M.Sc.]**, [Fach], [Universität], [Jahr]
+  - Masterarbeit: *[Titel der Masterarbeit]*
+
+- **[Abschluss, z.B. B.A. / B.Sc.]**, [Fach], [Universität], [Jahr]
+
+## Forschungsinteressen
+
+<!-- TODO: Forschungsschwerpunkte als Liste eintragen -->
+
+- [Forschungsinteresse 1]
+- [Forschungsinteresse 2]
+- [Forschungsinteresse 3]
+- [Forschungsinteresse 4]
+
+## Publikationen
+
+Siehe [Publikationsseite](research/publications/index.qmd).
+
+## Vorträge
+
+Siehe [Vortragsseite](talks/index.qmd).
+
+## Weitere Tätigkeiten
+
+<!-- TODO: Folgende Abschnitte nach Bedarf anpassen oder entfernen -->
+
+### Gutachtertätigkeit
+
+<!-- TODO: Zeitschriften, für die Peer-Review übernommen wurde -->
+
+- [Zeitschrift 1]
+- [Zeitschrift 2]
+
+### Mitgliedschaften
+
+<!-- TODO: Fachgesellschaften und Netzwerke -->
+
+- [Fachgesellschaft / Netzwerk 1]
+- [Fachgesellschaft / Netzwerk 2]
+
+## Kontakt
+
+<!-- TODO: Kontaktdaten anpassen -->
+
+[Vorname Nachname]
+[Institut/Lehrstuhl]
+[Universität]
+[Straße und Hausnummer]
+[PLZ Ort]
+
+E-Mail: [vorname.nachname@beispiel-uni.de](mailto:vorname.nachname@beispiel-uni.de)

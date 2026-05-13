@@ -1,0 +1,30 @@
+/* Eigene CSS-Anpassungen für die akademische Homepage */
+/* Dieses Stylesheet ergänzt das Quarto-Theme "flatly" */
+
+/* -------------------------------------------------------
+   FARBEN
+   Hier können Akzentfarben angepasst werden.
+   Das flatly-Theme verwendet standardmäßig:
+     - Primärfarbe: #2c3e50 (dunkles Blau-Grau)
+     - Akzentfarbe: #18bc9c (Türkis-Grün)
+   Beispiel:
+     a { color: #your-color; }
+------------------------------------------------------- */
+
+/* -------------------------------------------------------
+   TYPOGRAFIE
+   Beispiel für eine andere Schriftgröße im Fließtext:
+     body { font-size: 1.05rem; }
+------------------------------------------------------- */
+
+/* -------------------------------------------------------
+   NAVBAR
+   Beispiel für eine angepasste Navbar-Hintergrundfarbe:
+     .navbar { background-color: #your-color !important; }
+------------------------------------------------------- */
+
+/* -------------------------------------------------------
+   PUBLIKATIONSLISTE
+   Einträge in der Publikationsliste etwas absetzen:
+------------------------------------------------------- */
+/* ul li { margin-bottom: 0.5rem; } */

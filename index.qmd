@@ -1,0 +1,49 @@
+---
+title: "[Vorname Nachname]"
+# TODO: Titel auf den eigenen Namen anpassen
+about:
+  template: trestles
+  image: img/placeholder.jpg
+  # TODO: Eigenes Foto unter img/ ablegen und Dateinamen hier anpassen (z.B. img/mein-foto.jpg)
+  links:
+    - text: "ORCID"
+      href: "https://orcid.org/0000-0000-0000-0000"
+      # TODO: ORCID-URL mit eigener ID anpassen
+    - text: "Google Scholar"
+      href: "https://scholar.google.com/"
+      # TODO: Google Scholar-Profil-URL anpassen
+    - icon: building
+      text: "Institutsseite"
+      href: "https://www.beispiel-universitaet.de/personen/vorname-nachname"
+      # TODO: URL der eigenen Institutsseite anpassen
+    - icon: envelope
+      text: "E-Mail"
+      href: "mailto:vorname.nachname@beispiel-uni.de"
+      # TODO: Eigene E-Mail-Adresse eintragen
+comments: false
+---
+
+<!-- TODO: Bio-Text anpassen.
+     Typische Inhalte:
+       - Aktuelle Position und Institution (1 Satz)
+       - Hauptforschungsinteressen (2-3 Stichworte oder Sätze)
+       - Kurze Beschreibung der Dissertation oder wichtigster Projekte
+       - Optional: Kooperationen, Forschungsgruppe, Förderprojekte
+-->
+
+## Bio
+
+Mein Name ist [Vorname Nachname] und ich bin [Berufsbezeichnung, z.B. Doktorand/in] an der
+[Institut/Lehrstuhl], [Universität].
+
+Meine Forschung beschäftigt sich mit [Hauptforschungsthema 1], [Hauptforschungsthema 2]
+und [Hauptforschungsthema 3].
+
+<!-- TODO: Weitere Absätze hinzufügen, z.B. zur Dissertation, zu aktuellen Projekten
+     oder zu Kooperationen. -->
+
+In meiner Dissertation untersuche ich [Thema der Dissertation] mit besonderem Fokus auf
+[methodischen Ansatz / empirische Perspektive / theoretische Fragestellung].
+
+Auf dieser Homepage finde sich Informationen zu meiner Forschung, meinen Vorträgen
+und meiner Person.

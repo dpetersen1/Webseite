@@ -1,0 +1,55 @@
+---
+title: "Publications"
+# TODO: Seitentitel anpassen, z.B. "Publikationen" für eine deutsche Homepage
+---
+
+<!-- TODO: Einleitungstext anpassen. Typische Inhalte:
+     - Kurze Beschreibung der Forschungsschwerpunkte
+     - Hinweis auf Zotero/Google Scholar für vollständige Liste
+     - Hinweis auf Preprint-Server oder Open-Access-Versionen -->
+
+Auf dieser Seite finden sich meine akademischen Publikationen sowie weitere
+Veröffentlichungen. 
+
+---
+
+## Akademische Publikationen
+
+<!-- references -->
+
+## 2023
+
+- Mustermann M., Schmidt A. (2023). Economic Inequality and Social Mobility: A Cross-Country Analysis, _Journal of Economic Studies_, **50**(3): 245--278. doi: [10.1234/jes.2023.050](https://doi.org/10.1234/jes.2023.050)
+
+## 2021
+
+- Mustermann M. (2021). Complexity, Institutions, and Economic Development, _Cambridge Journal of Economics_, **45**(2): 389--412. doi: [10.1093/cje/beaa055](https://doi.org/10.1093/cje/beaa055)
+
+## 2020
+
+- Mustermann M. (2020). _Political Economy of Sustainable Development_. London: Routledge.
+
+## 2019
+
+- Mustermann M. (2019). Institutions, Technology, and Structural Change, in: Wagner K., Becker M. (Eds.): _Handbook of Evolutionary Economics_. Cheltenham: Edward Elgar, pp. 123--145.
+
+<!-- /references -->
+
+---
+
+## Weitere Veröffentlichungen
+
+<!-- TODO: Dieser Abschnitt enthält nicht-akademische Publikationen wie
+     Blogbeiträge, Zeitungsartikel, Policy Papers etc. -->
+
+<!-- nonacademicpubs -->
+
+## 2022
+
+- Mustermann M. (2022). Why Economic Models Need More Complexity, in: _Economic Perspectives Blog_, March: [Link](https://example.com/blog/2022/complexity).
+
+## 2021
+
+- Mustermann M., Schmidt A. (2021). Rethinking Growth: A Policy Brief, in: _Wirtschaftsdienst_, November: [Link](https://example.com/policy/2021/growth).
+
+<!-- /nonacademicpubs -->

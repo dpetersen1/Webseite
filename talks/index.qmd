@@ -1,0 +1,52 @@
+---
+title: "Talks and Presentations"
+# TODO: Seitentitel anpassen
+---
+
+<!-- TODO: Einleitungstext anpassen. Typische Inhalte:
+     - Überblick über Vortragstätigkeit
+     - Unterscheidung zwischen eingeladenen Vorträgen und Konferenzbeiträgen -->
+
+Auf dieser Seite finden sich meine eingeladenen Vorträge und Konferenzbeiträge
+sowie Interviews und Podcast-Auftritte.
+
+---
+
+## Vorträge und Konferenzbeiträge
+
+<!-- keynotes -->
+
+## 2023
+
+- 15. September 2023: [The Future of Economic Policy in a Globalized World](https://example.com/recording/2023) (Die Zukunft der Wirtschaftspolitik in einer globalisierten Welt), Invited Keynote (Berlin Annual Economics Conference, language: English).
+
+- 22. Juni 2023: Complexity and Institutions: A New Framework, Conference Paper (Annual Meeting of the German Economic Association, Hamburg, language: English).
+
+## 2022
+
+- 8. November 2022: Nachhaltige Wirtschaftspolitik: Herausforderungen und Chancen, Public Lecture (Europa-Universität Flensburg, Public Lecture Series, language: German). Organisiert vom Institut für Plurale Ökonomik.
+
+## 2021
+
+- 3. März 2021: Globalization and Labor Markets: New Evidence, Conference Paper (International Conference on Heterodox Economics, Vienna, language: English).
+
+<!-- /keynotes -->
+
+---
+
+## Interviews und Podcasts
+
+<!-- TODO: Dieser Abschnitt enthält Interviews, Podcast-Auftritte etc.
+     Leer lassen oder den gesamten Abschnitt entfernen, falls nicht relevant. -->
+
+<!-- podcasts -->
+
+## 2023
+
+- 2023-05-18: Wirtschaft neu denken: Zwischen Wachstum und Nachhaltigkeit, in: _Wirtschaft im Gespräch Podcast_ (by Müller S.; language: German): [Link](https://example.com/podcast/2023/05).
+
+## 2022
+
+- 2022-09-30: The Economics of Climate Change, in: _Research Talks Radio_ (by Johnson E.; language: English).
+
+<!-- /podcasts -->

@@ -1,0 +1,29 @@
+project:
+  type: website
+
+website:
+  title: "[Vorname Nachname]"  # TODO: Websitetitel anpassen
+  description: "[Kurze Beschreibung deiner Forschung – wird in Suchmaschinen angezeigt]"  # TODO: Anpassen
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - text: Research
+        menu:
+          - text: Publications
+            href: research/publications/index.qmd
+      - href: talks/index.qmd
+        text: Talks
+      - href: about.qmd
+        text: About
+  page-footer:
+    left: "[Vorname Nachname], 2024–"  # TODO: Namen und Jahr anpassen
+    right:
+      - icon: github
+        href: "https://github.com/"  # TODO: GitHub-Profil-URL anpassen oder entfernen
+
+format:
+  html:
+    theme: flatly
+    css: styles.css
+    toc: true

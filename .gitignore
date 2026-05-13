@@ -1,0 +1,23 @@
+# Quarto-Output (wird nicht versioniert; Deployment läuft über `quarto publish`)
+_site/
+.quarto/
+_freeze/
+
+# RStudio-Benutzerdateien (gerätespezifisch, nicht teilen)
+.Rproj.user/
+.Rhistory
+.RData
+
+# Python virtual environment
+.venv/
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
+
+# Claude Code – nicht ins Template aufnehmen
+CLAUDE.md
+claude-code-prompt.md
+
+/.quarto/
+**/*.quarto_ipynb
